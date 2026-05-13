@@ -1,0 +1,13 @@
+prog<1-4>.txt
+1. Network tools: ping, ipconfig, ifconfig, tracert, arp, netstat, whois.
+2. Password cracking tools: John the Ripper, Ophcrack. Verify the strength of passwords using these tools.
+3. nmap/zenmap to analyze a remote machine.
+4. Burp proxy to capture and modify the message
+prog<5-11>.py 
+5.  caesar cipher substitution 
+6. monoalphabetic (prog6_Monoalphabetic.py) and polyalphabetic(prog6_Polyalphabetic.py)
+7. playfair cipher substitution
+8. hill cipher substitution
+9. rail fence cipher transposition
+10. row transposition cipher transposition
+11. product cipher transposition

@@ -1,0 +1,76 @@
+
+Aim
+To study and demonstrate the use of common network troubleshooting and information-gathering 
+tools such as ping, ipconfig, ifconfig, tracert, arp, netstat, and whois.
+
+Objective
+To check network connectivity using ping.
+To view IP configuration details using ipconfig and ifconfig.
+To trace the path taken by packets using tracert.
+To display and analyze the ARP cache using arp.
+To view active network connections using netstat.
+To obtain domain registration information using whois.
+
+Requirements
+A computer with Windows/Linux
+Command Prompt / Terminal
+Active internet connection
+Basic knowledge of IP addresses and network interfaces
+
+Tools Used
+ping
+ipconfig
+ifconfig
+tracert
+arp
+netstat
+whois
+
+Steps / Procedure
+1. Using ping
+Open Command Prompt or Terminal.
+Type the command:
+    ping google.com
+Observe the replies to check whether the destination is reachable.
+2. Using ipconfig
+On Windows, type:
+    ipconfig
+To view detailed information, type:
+    ipconfig /all
+This displays IP address, subnet mask, default gateway, DNS details, and adapter information.
+3. Using ifconfig
+On Linux, type:
+    ifconfig
+It shows the network interface details such as IP address, MAC address, and interface status.
+4. Using tracert
+Type:
+    tracert google.com
+This shows the route followed by packets from the source computer to the destination.
+5. Using arp
+Type:
+arp -a
+This displays the ARP table, which contains IP-to-MAC address mappings of devices on the local network.
+6. Using netstat
+Type:
+    netstat
+For detailed active connections, type:
+netstat -an
+It shows active TCP/UDP connections and listening ports.
+7. Using whois
+Type:
+    whois google.com
+It provides domain registration details such as registrar, registration date, and owner-related information.
+
+Result
+The network tools were successfully used to:
+test connectivity,
+display IP configuration,
+trace packet routes,
+view ARP mappings,
+check active connections,
+and retrieve domain registration details.
+
+Conclusion
+The practical demonstrated the use of important network utility tools used in information security and network 
+administration. These tools help in diagnosing connectivity issues, analyzing network behavior, and gathering 
+useful information about systems and domains.

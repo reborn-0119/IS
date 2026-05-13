@@ -1,0 +1,72 @@
+Aim
+To study and demonstrate the use of password cracking tools such as 
+John the Ripper and Ophcrack for verifying the strength of passwords 
+in a test environment.
+
+Objective
+To understand the concept of password cracking.
+To learn how password recovery tools work.
+To test password strength using John the Ripper and Ophcrack.
+To analyze weak and strong passwords based on cracking difficulty.
+
+Requirements
+Computer system with Windows/Linux
+Internet connection
+
+Password cracking tools:
+John the Ripper
+Ophcrack
+Sample password hash files or test accounts
+Command Prompt / Terminal access
+
+Part A: Using John the Ripper
+Steps / Procedure
+1. Install John the Ripper
+Download and install John the Ripper
+2. Create a Sample Password Hash
+Generate a test password hash using an online MD5/SHA generator or Linux command:
+    echo -n password123 | md5sum
+Save the generated hash into a text file named:
+    hashes.txt
+3. Run John the Ripper
+Open Command Prompt or Terminal.
+Navigate to the John the Ripper directory.
+Run:
+    john hashes.txt
+4. Display Cracked Passwords
+Type:
+    john --show hashes.txt
+5. Observe Results
+Weak passwords are cracked quickly.
+Complex passwords take longer or may not crack easily.
+
+Part B: Using Ophcrack
+Steps / Procedure
+1. Install Ophcrack
+Download and install Ophcrack
+2. Launch Ophcrack
+Open the software.
+Load local SAM files or sample hashes.
+3. Start Cracking Process
+Click on the Crack option.
+Ophcrack uses rainbow tables to recover passwords.
+4. Analyze Password Strength
+Simple passwords are recovered quickly.
+Strong passwords with symbols and mixed characters are harder to recover.
+
+Observation
+Password Type	                Cracking Difficulty	    Result
+Simple Password (123456)	    Very Easy	            Cracked Quickly
+Dictionary Word (password)	    Easy	                Cracked
+Mixed Password (Pass@123)	    Medium	                Took More Time
+Strong Password (A#9xL!2qP)	    Difficult	            Not Cracked Easily
+
+Result
+The password cracking tools were successfully used to test and analyze password strength. 
+Weak passwords were cracked easily, while strong passwords provided better resistance against attacks.
+
+Conclusion
+This practical demonstrated how password cracking tools can be used in cybersecurity 
+for password auditing and security testing. It highlighted the importance of using 
+strong passwords containing uppercase letters, lowercase letters, numbers, and special 
+characters to improve security.

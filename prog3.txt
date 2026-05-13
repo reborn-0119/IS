@@ -1,0 +1,84 @@
+Aim
+To study and demonstrate the use of Nmap and Zenmap for analyzing a remote machine and 
+identifying open ports, running services, and network information.
+
+Objective
+To understand the basics of network scanning.
+To learn how to use Nmap for port and service scanning.
+To analyze a remote machine using Zenmap’s graphical interface.
+To identify open ports and active services on a target system.
+
+Requirements
+Computer system with Windows/Linux
+Internet or local network connection
+
+Installed tools:
+Nmap
+Zenmap
+Command Prompt / Terminal
+Target IP address or domain name
+
+Part A: Using Nmap
+Steps / Procedure
+1. Install Nmap
+Download and install Nmap
+2. Open Command Prompt / Terminal
+Launch Command Prompt (Windows) or Terminal (Linux).
+3. Perform a Basic Scan
+Type:
+    nmap <target_ip>
+Example:
+nmap 192.168.1.1
+4. Scan a Website
+Type:
+    nmap google.com
+5. Perform Service Version Detection
+Type:
+    nmap -sV <target_ip>
+This identifies running services and their versions.
+6. Perform OS Detection
+Type:
+    nmap -O <target_ip>
+This attempts to identify the operating system of the target machine.
+7. Analyze Results
+Observe:
+Open ports
+Port states
+Running services
+Service versions
+OS details
+
+Part B: Using Zenmap
+Steps / Procedure
+1. Open Zenmap
+Launch the Zenmap application.
+2. Enter Target Address
+Type the target IP address or domain name in the target field.
+3. Select Scan Profile
+Choose a scan type such as:
+Intense Scan
+Quick Scan
+Regular Scan
+4. Start the Scan
+Click on the Scan button.
+5. Observe Scan Output
+Zenmap displays:
+Open ports
+Host details
+Topology map
+Scan summary
+
+Observation
+Scan Type	       Purpose	                    Observation
+Basic Scan	        Detect open ports	        Found active ports
+Service Scan (-sV)	Detect service versions	    Displayed service details
+OS Detection (-O)	Identify operating system	Estimated target OS
+Zenmap Intense Scan	Detailed analysis	        Displayed detailed network information
+Result
+The remote machine was successfully analyzed using Nmap and Zenmap. Open ports, running services, 
+and system-related information were identified successfully.
+
+Conclusion
+This practical demonstrated the use of Nmap and Zenmap as powerful network scanning and security 
+analysis tools. These tools are useful for detecting open ports, identifying services, and analyzing 
+systems for security assessment and network administration purposes.

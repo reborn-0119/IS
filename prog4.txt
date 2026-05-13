@@ -1,0 +1,77 @@
+Aim
+To study and demonstrate the use of Burp Suite Proxy to capture, intercept, 
+and modify HTTP requests and responses between a client and a web server.
+
+Objective
+To understand the working of a web proxy.
+To configure a browser to use Burp Suite as a proxy.
+To capture HTTP requests and responses.
+To modify intercepted messages before forwarding them to the server.
+To understand the importance of secure web communication.
+
+Requirements
+Computer system with Windows/Linux
+Internet connection
+Installed software:
+Burp Suite
+Web browser (Chrome/Firefox)
+Basic knowledge of HTTP requests and responses
+
+Steps / Procedure
+1. Install Burp Suite
+Download and install Burp Suite Community Edition
+2. Launch Burp Suite
+Open Burp Suite.
+Select:
+    Temporary Project → Start Burp
+3. Configure Browser Proxy Settings
+Open browser network settings.
+Set manual proxy configuration:
+IP Address:
+    127.0.0.1
+Port:
+    8080
+Save the settings.
+4. Enable Intercept
+In Burp Suite:
+    Proxy → Intercept
+Turn:
+    Intercept is ON
+5. Capture a Request
+Open a website in the browser.
+Burp Suite captures the HTTP request before it reaches the server.
+The intercepted request appears in the Intercept tab.
+Example:
+GET /index.html HTTP/1.1
+Host: example.com
+User-Agent: Mozilla/5.0
+6. Modify the Request
+Edit request parameters or headers.
+Example modification:
+    User-Agent: CustomBrowser
+or change:
+    id=1
+to
+    id=2
+7. Forward the Request
+Click the Forward button.
+The modified request is sent to the server.
+8. Observe the Response
+Analyze the server response in:
+    HTTP History
+Observe how modified requests affect the response.
+Observation
+Activity	            Observation
+Proxy Configuration	    Browser traffic routed through Burp Suite
+Request Interception	HTTP requests captured successfully
+Message Modification	Parameters and headers modified
+Response Analysis	    Server responses observed successfully
+Result
+Burp Suite Proxy was successfully used to intercept, capture, and modify 
+HTTP requests and responses between the browser and the web server.
+
+Conclusion
+This practical demonstrated the working of Burp Suite Proxy as a web security 
+testing tool. It helped in understanding how HTTP communication can be intercepted 
+and modified, highlighting the importance of secure web application design and input 
+validation.
